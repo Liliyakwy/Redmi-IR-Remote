@@ -1,0 +1,11 @@
+tools/
+out/
+assets/
+extract.cjs
+*.idsig
+*.apk
+!Remote-K60-K70-K80.apk
+*.p12
+*.pass
+*.jks
+*.keystore
